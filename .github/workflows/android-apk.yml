@@ -8,8 +8,9 @@ on:
       - 'public/**'
       - 'index.html'
       - 'package.json'
+      - 'package-lock.json'
       - 'vite.config.ts'
-      - 'capacitor.config.ts'
+      - 'capacitor.config.json'
       - '.github/workflows/android-apk.yml'
   workflow_dispatch:
 
@@ -43,6 +44,12 @@ jobs:
 
       - name: Build web app for Android
         run: npm run build
+
+      - name: Verify Capacitor configuration
+        run: |
+          test -f capacitor.config.json
+          grep -q '"appId": "com.hamid.fastfood"' capacitor.config.json
+          npx cap config
 
       - name: Add Android platform
         run: npx cap add android
