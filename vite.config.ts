@@ -5,7 +5,7 @@ import path from 'path';
 import { defineConfig } from 'vite';
 
 export default defineConfig({
-  base: '/FASTFOOD-HAMID/',
+  base: process.env.GITHUB_PAGES === 'true' ? '/FASTFOOD-HAMID/' : './',
   plugins: [
     react(),
     tailwindcss(),
