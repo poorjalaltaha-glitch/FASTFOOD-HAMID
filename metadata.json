@@ -1,0 +1,6 @@
+{
+  "name": "فست‌فود حمید",
+  "description": "فست‌فود حمید؛ طعم خوشمزه‌ای که فراموش نمی‌کنی! مشاهده منوی کامل پیتزا، برگر ذغالی، سوخاری، پیش‌غذا، ساندویچ و فلافل لبنانی با سفارش مستقیم تلفنی.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

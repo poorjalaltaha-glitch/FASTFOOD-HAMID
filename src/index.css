@@ -1,0 +1,172 @@
+@import "tailwindcss";
+
+@theme {
+  --color-deep-black: #0B0B0D;
+  --color-dark-charcoal: #171719;
+  --color-vibrant-red: #E52323;
+  --color-golden-yellow: #FFC928;
+  --color-warm-gold: #D9A441;
+  --color-primary: #E52323;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #410002;
+  --color-on-primary-container: #FFDAD5;
+  --color-secondary: #FFC928;
+  --color-on-secondary: #0B0B0D;
+  --color-secondary-container: #3E2E00;
+  --color-on-secondary-container: #FFDF95;
+  --color-tertiary: #D9A441;
+  --color-on-tertiary: #0B0B0D;
+  --color-surface: #0B0B0D;
+  --color-on-surface: #FFFFFF;
+  --color-surface-container-low: #121215;
+  --color-surface-container: #171719;
+  --color-surface-container-high: #222226;
+  --color-surface-container-highest: #2E2E34;
+  --color-on-surface-variant: #C8C6C8;
+  --color-outline: #929092;
+  --color-outline-variant: #303032;
+  --color-success: #22C55E;
+  --color-on-success: #0B0B0D;
+  --color-error: #FF5449;
+  --color-on-error: #410002;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 64px;
+  --spacing-page-margin: 16px;
+
+  --font-display: "Lalezar", sans-serif;
+  --font-headline: "Vazirmatn", sans-serif;
+  --font-title: "Vazirmatn", sans-serif;
+  --font-body: "Vazirmatn", sans-serif;
+  --font-label: "Vazirmatn", sans-serif;
+
+  --text-display-lg: 52px;
+  --text-display-lg--line-height: 64px;
+  --text-display-lg--font-weight: 400;
+
+  --text-display-lg-mobile: 32px;
+  --text-display-lg-mobile--line-height: 42px;
+  --text-display-lg-mobile--font-weight: 400;
+
+  --text-headline-lg: 32px;
+  --text-headline-lg--line-height: 44px;
+  --text-headline-lg--font-weight: 800;
+
+  --text-headline-md: 24px;
+  --text-headline-md--line-height: 34px;
+  --text-headline-md--font-weight: 700;
+
+  --text-title-lg: 20px;
+  --text-title-lg--line-height: 30px;
+  --text-title-lg--font-weight: 700;
+
+  --text-title-md: 16px;
+  --text-title-md--line-height: 24px;
+  --text-title-md--font-weight: 700;
+
+  --text-body-lg: 16px;
+  --text-body-lg--line-height: 28px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 14px;
+  --text-body-md--line-height: 24px;
+  --text-body-md--font-weight: 400;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 18px;
+  --text-label-sm--font-weight: 500;
+
+  --transition-duration-state-change: 150ms;
+  --transition-duration-surface-enter: 280ms;
+  --transition-duration-surface-exit: 180ms;
+
+  --transition-timing-function-state-change: ease-out;
+  --transition-timing-function-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+  --transition-timing-function-surface-exit: cubic-bezier(0.3, 0, 1, 1);
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #0B0B0D;
+    color: #FFFFFF;
+    font-family: "Vazirmatn", sans-serif;
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid #FFC928;
+    outline-offset: 2px;
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-family: "Material Symbols Outlined";
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  letter-spacing: normal;
+  text-transform: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+.material-icon-filled {
+  font-variation-settings: "FILL" 1;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.55s cubic-bezier(0.2, 0, 0, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up {
+    animation: none;
+  }
+  html.scroll-smooth {
+    scroll-behavior: auto;
+  }
+}
+
+/* Native dialog backdrop styling */
+dialog::backdrop {
+  background-color: rgba(11, 11, 13, 0.85);
+  backdrop-filter: blur(4px);
+}
